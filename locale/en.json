@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation find",
+    "description": "Adds a magnifier beside the session title, a find bar above the composer, and a Find in conversation action to the text-selection pill. On Desktop press Mod+F (focus must be inside the conversation) or click the magnifier to search text rendered in the Chat view of the current conversation; matches are highlighted and you can step through them with Enter / Shift+Enter, or close with Esc. Search is literal and case-insensitive, including Chinese substrings, and is limited to rendered message and tool text: pending sends, unloaded history, folded or hidden content, action-button labels, and other conversation views are not searched, and one match cannot span separate text nodes. The query is trimmed and inner whitespace is matched literally; at most 5000 matches are listed. Web has no default shortcut. The optional Enable new file preview setting reserves Mod+F and disables it until the shortcut is reassigned."
+  }
+}
