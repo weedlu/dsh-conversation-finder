@@ -692,10 +692,11 @@ window.__ModuleLoader__.load({
             id: 'conversation-finder.open',
             label: () => tt('shortcut.label'),
             aliases: ['find in conversation', 'search conversation'],
+            // DSH 0.4's always-on code viewer reserves Mod+F for Find in file.
             defaults: {
-              'desktop:macos': { code: 'KeyF', modifiers: ['primary'] },
-              'desktop:windows': { code: 'KeyF', modifiers: ['primary'] },
-              'desktop:linux': { code: 'KeyF', modifiers: ['primary'] },
+              'desktop:macos': { code: 'KeyF', modifiers: ['primary', 'shift'] },
+              'desktop:windows': { code: 'KeyF', modifiers: ['primary', 'shift'] },
+              'desktop:linux': { code: 'KeyF', modifiers: ['primary', 'shift'] },
             },
             regions: ['page', 'editable'],
             modals: [],

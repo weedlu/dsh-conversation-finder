@@ -6,9 +6,9 @@ A DSH plugin that adds a literal find bar to the current conversation.
 
 - A magnifier button beside the session title (in the conversation header
   actions).
-- **Mod+F** on Desktop (`Ctrl+F` / `Cmd+F`). The command runs only when focus is
-  inside a conversation region. Web has no default binding; assign one in
-  Settings → Keyboard shortcuts if wanted.
+- **Mod+Shift+F** on Desktop (`Ctrl+Shift+F` / `Cmd+Shift+F`). The command runs
+  only when focus is inside a conversation region. Web has no default binding;
+  assign one in Settings → Keyboard shortcuts if wanted.
 - A find bar above the composer, shown while the find is open.
 - A **Find in conversation** action in the text-selection pill after selecting
   message text.
@@ -52,10 +52,10 @@ nothing anywhere and does not change the conversation or any session data.
   (`data-conversation-content`, `data-conversation-session`,
   `data-chat-node-key`, `data-composer-seat`). A future DSH release may change
   them.
-- The optional **Enable new file preview** setting registers Mod+F as a fixed
-  shortcut. While it is on, the finder's Mod+F binding conflicts and is
-  disabled; use the magnifier or the selection action, or reassign the
-  shortcut in Settings → Keyboard shortcuts.
+- DSH's built-in **Find in file** in the right-sidebar code viewer uses Mod+F.
+  The finder therefore binds Mod+Shift+F on Desktop. Do not bind the finder to
+  Mod+F if you still need Find in file: DSH 0.4 lets the saved Mod+F binding
+  take precedence over that built-in shortcut.
 
 ## Install
 
@@ -67,5 +67,6 @@ nothing anywhere and does not change the conversation or any session data.
   folder, or install it with the `plugin_manager` tool (`install_bundle`,
   target = this directory).
 
-Requires DSH 0.3.x (`engines.dsh` is `^0.3.0-rc.2`). Refresh the GUI after
-installation if the magnifier does not appear immediately.
+Requires DSH 0.3.0-rc.2+ (0.3.x) or 0.4.0-rc.1+ (0.4.x) (`engines.dsh` is
+`>=0.3.0-rc.2 <0.4.0-0 || ^0.4.0-rc.1`). Refresh the GUI after installation if
+the magnifier does not appear immediately.

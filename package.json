@@ -1,6 +1,6 @@
 {
   "name": "dsh-conversation-finder",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "Find text in the current conversation, with literal matching and in-place highlights.",
   "license": "MIT",
@@ -21,7 +21,7 @@
     "conversation"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": ">=0.3.0-rc.2 <0.4.0-0 || ^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
